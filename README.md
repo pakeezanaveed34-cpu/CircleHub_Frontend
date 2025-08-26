@@ -1,3 +1,4 @@
+
 <body>
     <h1>CircleHub</h1>
     <p><strong>CircleHub</strong> is a free, real-time web platform where people can meet, connect, and communicate through public rooms, private friendships, and communities. Sign in with Google, join public rooms, chat with friends, or create your own community — all in one simple and powerful platform.</p>
