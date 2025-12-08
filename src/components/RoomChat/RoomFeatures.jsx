@@ -43,7 +43,7 @@ function RoomFeatures({
             ) : (
               <FaVideoSlash size={24} className="text-red-500" />
             )}
-          </button>
+          </button> 
 
           {/* Hang-up Button */}
           <button
